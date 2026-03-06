@@ -357,7 +357,6 @@ Pull requests welcome. Areas especially needed:
 
 <div align="center">
 
-**Built with Claude Sonnet · React · zero UI dependencies**
 
 *"We don't always know when we're being manipulated.*
 *Now we can find out."*
