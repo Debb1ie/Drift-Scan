@@ -38,7 +38,7 @@ Every day, **billions of people** consume content shaped by invisible forces —
 - 📖 A Wikipedia article gets quietly reworded over 47 edits to favor one political interpretation
 - 🧵 A viral thread uses 6 different manipulation tactics in 280 characters
 
-**DriftScan** is the first tool that doesn't just check facts — it forensically analyzes the *architecture of persuasion* itself, powered by Claude AI.
+**DriftScan** is the first tool that doesn't just check facts — it forensically analyzes the *architecture of persuasion* itself.
 
 <br/>
 
